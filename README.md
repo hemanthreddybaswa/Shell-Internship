@@ -28,3 +28,5 @@ Total Vehicles: All powered vehicles registered in the county. This includes ele
 Percent Electric Vehicles: Comparison of electric vehicles versus their non-electric counterparts.
 
 Dataset Link: https://www.kaggle.com/datasets/sahirmaharajj/electric-vehicle-population-size-2024/data
+
+Live Project Link: https://shell-internship-8yzfxazxojxeh5jkddafat.streamlit.app/
